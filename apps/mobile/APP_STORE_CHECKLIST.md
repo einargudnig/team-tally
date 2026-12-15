@@ -10,8 +10,8 @@ Last updated: 2026-05-28. Everything left to take v1 live, in order.
 - [x] ASC App record created (App ID `6764513102`, Team ID `7AWFJS2W5C`)
 - [x] `eas.json` wired with ASC + Apple Team IDs
 - [x] EAS project linked (`projectId: 76fb9830-...`)
-- [x] Privacy policy live at https://team-tally.app/privacy
-- [x] Support page live at https://team-tally.app/support
+- [x] Privacy policy live at https://team-tally.einargudni.com/privacy
+- [x] Support page live at https://team-tally.einargudni.com/support
 - [x] Apple Distribution Cert + Provisioning Profile generated and cached on EAS
 - [x] Builds 3–8 submitted to TestFlight via `eas submit`
 - [x] Store metadata drafted in `STORE_METADATA.md`
@@ -48,7 +48,7 @@ Open https://appstoreconnect.apple.com → My Apps → Team Tally → **App Info
 - [ ] **Secondary Category** (optional): `Social Networking`
 - [ ] **Content Rights**: ✓ "Does not contain, show, or access third-party content"
 - [ ] **Age Rating** → Edit → answer all **No / None** → result should be **4+**
-- [ ] **Privacy Policy URL**: `https://team-tally.app/privacy`
+- [ ] **Privacy Policy URL**: `https://team-tally.einargudni.com/privacy`
 
 ---
 
@@ -141,8 +141,8 @@ football,soccer,sports,club,coach,captain,kitty,dues,locker,fundraiser,hockey,ru
 
 ### URLs
 
-- [ ] **Support URL**: `https://team-tally.app/support`
-- [ ] **Marketing URL** (optional): `https://team-tally.app`
+- [ ] **Support URL**: `https://team-tally.einargudni.com/support`
+- [ ] **Marketing URL** (optional): `https://team-tally.einargudni.com`
 
 ### Build
 

@@ -107,19 +107,19 @@ Count: **120 / 170**
 ## Support URL
 
 ```
-https://team-tally.app/support
+https://team-tally.einargudni.com/support
 ```
 
 ## Marketing URL (optional)
 
 ```
-https://team-tally.app
+https://team-tally.einargudni.com
 ```
 
 ## Privacy Policy URL
 
 ```
-https://team-tally.app/privacy
+https://team-tally.einargudni.com/privacy
 ```
 
 ---

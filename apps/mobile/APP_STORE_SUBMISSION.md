@@ -30,7 +30,7 @@ After creating, **note these two values** for `eas.json`:
 - **Category**: Primary `Sports` or `Social Networking`; Secondary optional
 - **Content Rights**: tick "Does not contain, show, or access third-party content"
 - **Age Rating** → Edit → questionnaire — answer all "No" / "None" → likely lands at **4+**
-- **Privacy Policy URL**: `https://team-tally.app/privacy` (must be publicly reachable — Apple's reviewer will load this)
+- **Privacy Policy URL**: `https://team-tally.einargudni.com/privacy` (must be publicly reachable — Apple's reviewer will load this)
 
 ## 3. Pricing and Availability (left sidebar)
 
