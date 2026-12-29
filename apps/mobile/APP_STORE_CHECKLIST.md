@@ -156,7 +156,7 @@ football,soccer,sports,club,coach,captain,kitty,dues,locker,fundraiser,hockey,ru
 - [ ] **Contact Information**:
   - First name + last name
   - Phone number
-  - Email: `einargudnig@gmail.com` (or whichever you prefer)
+  - Email: `team-tally@einargudni.com` (or whichever you prefer)
 - [ ] **Notes**: paste:
 
 ```
