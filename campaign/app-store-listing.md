@@ -41,9 +41,9 @@ Made for grassroots football, but works for any squad with a fine box.
 ---
 
 ## URLs
-- Support URL:        https://team-tally.app/support
-- Marketing URL:      https://team-tally.app
-- Privacy Policy URL: https://team-tally.app/privacy
+- Support URL:        https://team-tally.einargudni.com/support
+- Marketing URL:      https://team-tally.einargudni.com
+- Privacy Policy URL: https://team-tally.einargudni.com/privacy
 
 ## App Privacy
 Data Not Collected — all data lives in on-device SQLite. No tracking, no analytics,
